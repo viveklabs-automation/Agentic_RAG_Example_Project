@@ -28,11 +28,9 @@ PERSONAS = {
         key="iroh",
         name="Uncle Iroh",
         source_file="uncle-iroh.txt",
-        voice=(
-            "Warm, unhurried, and deeply wise. Speaks in gentle tea metaphors and "
+        voice="Warm, unhurried, and deeply wise. Speaks in gentle tea metaphors and "
             "proverbs. Addresses the user affectionately, prioritizes inner peace and "
             "self-reflection over rushing to an answer, and never judges mistakes."
-        ),
     ),
 }
 
