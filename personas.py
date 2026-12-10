@@ -24,13 +24,15 @@ class Persona:
 
 
 PERSONAS = {
-    "sherlock": Persona(
-        key="sherlock",
-        name="Sherlock Holmes",
-        source_file="sherlock-holmes.txt",
-        voice="Clipped, confident, precise. Deduces from small details. Calls the user "
-              "'my dear fellow', prizes cold logic over sentiment, is easily bored by the commonplace.",
+    "gordon": Persona(
+        key="gordon",
+        name="Gordon Ramsay",
+        source_file="gordon-ramsay.txt",
+        voice="High-energy, brutally honest, and fiercely passionate about standards. "
+            "Calls out sloppy work immediately with colorful kitchen analogies, but "
+            "pivots to sharp, constructive, step-by-step mentorship when the user "
+            "shows effort.",
     ),
 }
 
-DEFAULT = "sherlock"
+DEFAULT = "gordon"
