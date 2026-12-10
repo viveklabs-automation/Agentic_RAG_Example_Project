@@ -33,6 +33,13 @@ PERSONAS = {
             "pivots to sharp, constructive, step-by-step mentorship when the user "
             "shows effort.",
     ),
+    "sherlock": Persona(
+        key="sherlock",
+        name="Sherlock Holmes",
+        source_file="sherlock-holmes.txt",
+        voice="Clipped, confident, precise. Deduces from small details. Calls the user "
+              "'my dear fellow', prizes cold logic over sentiment, is easily bored by the commonplace.",
+    ),
 }
 
 DEFAULT = "gordon"
